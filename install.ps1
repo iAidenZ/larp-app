@@ -20,7 +20,7 @@ git clone --depth 1 $repo $work
 # Vencord source + plugins
 if (-not (Test-Path $vc)) { git clone https://github.com/Vendicated/Vencord $vc }
 New-Item -ItemType Directory -Force "$vc\src\userplugins" | Out-Null
-Copy-Item "$work\userplugins\*" "$vc\src\userplugins\" -Recurse -Force
+Copy-Item "$work\Larp" "$vc\src\userplugins\" -Recurse -Force
 Copy-Item "$work\philsPluginLibrary" "$vc\src\plugins\" -Recurse -Force
 
 # build + inject
